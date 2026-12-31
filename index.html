@@ -2,18 +2,29 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="msvalidate.01" content="3D102FF5023D5CF3D35926F461AD02DE">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-D4KT63N2P2"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-D4KT63N2P2');</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NocturnOps — Your Business Runs While You Sleep</title>
     <meta name="description" content="AI automations that run your business while you sleep. Ready-to-deploy workflows, prompt packs, and done-for-you automation builds.">
     <meta property="og:title" content="NocturnOps — Your Business Runs While You Sleep">
     <meta property="og:description" content="10 AI automations that handle your leads, content, onboarding, and operations. $37 one-time.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://nocturnops.com">
+    <meta property="og:url" content="https://nocturnops.com/">
+    <meta property="og:site_name" content="NocturnOps">
+    <meta property="og:image" content="https://nocturnops.com/share.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="NocturnOps: your business runs while you sleep">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://nocturnops.com/share.png">
     <meta name="twitter:site" content="@NocturnOps">
     <meta name="twitter:title" content="NocturnOps — Your Business Runs While You Sleep">
     <meta name="twitter:description" content="10 AI automations that handle your leads, content, onboarding, and operations. $37 one-time.">
-    <link rel="canonical" href="https://nocturnops.com">
+    <link rel="canonical" href="https://nocturnops.com/">
+    <link rel="icon" href="/logo.svg" type="image/svg+xml">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://nocturnops.com/#organization", "name": "NocturnOps", "url": "https://nocturnops.com/", "logo": "https://nocturnops.com/logo.svg", "image": "https://nocturnops.com/share.png", "description": "AI automations that run your business while you sleep. Ready-to-deploy workflows, prompt packs, and done-for-you automation builds.", "sameAs": ["https://twitter.com/NocturnOps"], "parentOrganization": {"@type": "Organization", "name": "IBPROM Corp.", "url": "https://ibprom.com/"}}, {"@type": "WebSite", "@id": "https://nocturnops.com/#website", "name": "NocturnOps", "url": "https://nocturnops.com/", "inLanguage": "en", "publisher": {"@id": "https://nocturnops.com/#organization"}}, {"@type": "Service", "name": "AI Ops Sprint", "description": "A 5-day engagement: an audit of your operations, 3 custom AI automations, and the documentation to run them.", "provider": {"@id": "https://nocturnops.com/#organization"}, "url": "https://nocturnops.com/#service"}]}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -390,6 +401,9 @@
             font-size: 0.8rem;
         }
         footer a { color: var(--gold); text-decoration: none; }
+        footer .pos-credit { display: flex; justify-content: center; align-items: center; gap: 10px; width: 100%; margin-top: 10px; color: var(--gray); }
+        footer .pos-credit span { font-size: 0.7rem; letter-spacing: .12em; text-transform: uppercase; }
+        footer .pos-credit svg { height: 28px; width: auto; flex: none; }
 
         /* ============================================
            TABLET: 640px+
@@ -431,6 +445,7 @@
 
             footer {
                 flex-direction: row;
+                flex-wrap: wrap;
                 justify-content: space-between;
                 margin-top: 88px;
                 font-size: 0.85rem;
@@ -591,23 +606,38 @@
     </form>
     <div class="capture-note">No spam. Unsubscribe anytime.</div>
     <div class="success-msg" id="successMsg">You're in! Check your inbox for your first automation tip.</div>
+    <div class="success-msg" id="errorMsg" role="alert">Something went wrong. Please try again.</div>
 </section>
 
 <footer>
     <div>&copy; 2027 NocturnOps. All rights reserved.</div>
     <div><a href="https://twitter.com/NocturnOps">Twitter/X</a></div>
     <div style="width:100%;text-align:center;margin-top:8px;font-size:0.75rem;color:#5a6190;">NocturnOps is an IBPROM Corp. company</div>
+    <a href="https://proofofstanding.com" target="_blank" rel="noopener" aria-label="Designed by Proof of Standing" class="pos-credit"><span>Designed by</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 404 120" aria-hidden="true" focusable="false"><rect x="4" y="8" width="104" height="104" rx="14" fill="#c9a84c"/><g fill="#0a0e27"><rect x="33" y="30" width="46" height="8" rx="2"/><rect x="44" y="38" width="24" height="46"/><rect x="27" y="84" width="58" height="10" rx="2"/></g><g fill="#c9a84c"><rect x="50" y="44" width="4" height="34"/><rect x="58" y="44" width="4" height="34"/></g><g font-family="Inter,Arial,sans-serif" fill="#f0f0f5"><text x="132" y="50" font-weight="600" font-size="22" letter-spacing="7">PROOF OF</text><text x="129" y="100" font-weight="800" font-size="50" letter-spacing="1">STANDING</text></g></svg></a>
 </footer>
 
 <script>
+/* Saves the address to the "Website Sign-ups (all sites)" sheet, through the same address as josephsoares.com/signup.js */
 document.getElementById('emailForm').addEventListener('submit', function(e) {
     e.preventDefault();
-    var email = document.getElementById('emailInput').value;
-    var subs = JSON.parse(localStorage.getItem('nocturnops_subs') || '[]');
-    subs.push({ email: email, date: new Date().toISOString() });
-    localStorage.setItem('nocturnops_subs', JSON.stringify(subs));
-    document.getElementById('emailForm').style.display = 'none';
-    document.getElementById('successMsg').style.display = 'block';
+    var form = this, btn = form.querySelector('button'), err = document.getElementById('errorMsg');
+    err.style.display = 'none';
+    btn.disabled = true;
+    var d = new FormData();
+    d.append('site', 'nocturnops.com');
+    d.append('page', location.pathname);
+    d.append('form', 'newsletter');
+    d.append('name', '');
+    d.append('email', document.getElementById('emailInput').value.trim());
+    d.append('lang', 'en');
+    fetch('https://hook.us2.make.com/8ntmedlxks61dveah7yjbyoym9vbsunl', { method: 'POST', body: d, mode: 'no-cors' }).then(function() {
+        form.style.display = 'none';
+        document.getElementById('successMsg').style.display = 'block';
+        if (window.gtag) gtag('event', 'generate_lead', { form: 'newsletter' });
+    }).catch(function() {
+        btn.disabled = false;
+        err.style.display = 'block';
+    });
 });
 </script>
 
